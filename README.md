@@ -7,12 +7,12 @@
 
 ## Идея в трёх строках
 
-- **КТО** = роли (иерархия directors → leads → specialists, 13 субагентов).
+- **КТО** = роли (иерархия directors → leads → specialists, 14 субагентов).
 - **КАК** = знания. Единственный источник — установленные профильные геймдев-скиллы (Godot,
   дисциплины, жанры, воркфлоу). Роли не дублируют знания, а указывают, какой скилл открыть.
 - **РУКИ** = Godot MCP (плюс Blender MCP для 3D-ассетов).
 
-## Роли студии (13)
+## Роли студии (14)
 
 Роли не держат знания в себе — каждая **открывает нужный скилл** под задачу. «Скилл» здесь —
 установленный профильный модуль знаний (движок, дисциплина, жанр, воркфлоу). Ниже: чем
@@ -44,7 +44,8 @@
 | **Godot Specialist** (`godot-specialist`) | Движок: сцены, ноды, ресурсы, сигналы, анимация, UI, экспорт | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `godot-animation`, `godot-ui-control`, `godot-3d-essentials`, `godot-export` |
 | **Technical Artist** (`technical-artist`) | Материалы, шейдеры, VFX, производительность; мост между артом и кодом | `game-visuals`, `godot-shaders`, `shader-programming`, `performance-optimization` |
 | **Level Designer** (`level-designer`) | Уровни: планировка, поток, темп, метрики | `level-design`, `godot-3d-essentials` (`godot-tilemap` для 2D), `procedural-gen` |
-| **UI Designer** (`ui-designer`) | HUD, меню, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
+| **UX Designer** (`ux-designer`) | Путь игрока: поток экранов, онбординг, обратная связь, читаемость, доступность | `game-ui-ux`, `input-systems`, `game-docs` |
+| **UI Designer** (`ui-designer`) | HUD и меню: вёрстка, тема, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
 
 У всех ролей один **Definition of Done:** игра запускается + есть **доказательство**
 (скриншот/трейс из Godot MCP или зелёный тест). Короткая версия таблицы — в `templates/docs/ROLES.md`.
@@ -53,7 +54,7 @@
 
 ```
 .opencode/
-  agents/     13 ролей студии (creative-director … ui-designer)
+  agents/     14 ролей студии (directors → leads → specialists)
   commands/   команды цикла: /prototype, /dev-story, /playtest, /retro
 templates/
   AGENTS.md           правила проекта для агентов

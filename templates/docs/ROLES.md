@@ -39,7 +39,8 @@ OpenCode: каждая роль это субагент в `.opencode/agents/` (
 | **Godot Specialist** | `godot-specialist` | Движок: сцены, ноды, ресурсы, сигналы, анимация, UI, экспорт | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `godot-animation`, `godot-ui-control`, `godot-3d-essentials`, `godot-export` |
 | **Technical Artist** | `technical-artist` | Материалы, шейдеры, VFX, производительность | `game-visuals`, `godot-shaders`, `shader-programming`, `performance-optimization` |
 | **Level Designer** | `level-designer` | Уровни: планировка, поток, темп, метрики | `level-design`, `godot-3d-essentials`, `procedural-gen` |
-| **UI Designer** | `ui-designer` | HUD, меню, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
+| **UX Designer** | `ux-designer` | Путь игрока: поток экранов, онбординг, обратная связь, доступность | `game-ui-ux`, `input-systems`, `game-docs` |
+| **UI Designer** | `ui-designer` | HUD и меню: вёрстка, тема, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
 
 ## Команды цикла
 
