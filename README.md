@@ -12,6 +12,43 @@
   дисциплины, жанры, воркфлоу). Роли не дублируют знания, а указывают, какой скилл открыть.
 - **РУКИ** = Godot MCP (плюс Blender MCP для 3D-ассетов).
 
+## Роли студии (13)
+
+Роли не держат знания в себе — каждая **открывает нужный скилл** под задачу. «Скилл» здесь —
+установленный профильный модуль знаний (движок, дисциплина, жанр, воркфлоу). Ниже: чем
+занимается роль и какие скиллы использует в работе.
+
+### Директора — держат вижн и стандарты
+
+| Роль | Что делает | Скиллы |
+|---|---|---|
+| **Creative Director** (`creative-director`) | Держит вижн и «момент, который хочется повторить»; финальное слово по ощущениям и объёму идеи | `game-docs`, `game-feel` |
+| **Technical Director** (`technical-director`) | Архитектура, техстандарты, границы модулей, бюджет производительности | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `performance-optimization` |
+| **Producer** (`producer`) | Скоуп, план, бэклог, вехи и пайплайн; режет лишнее ради среза | `game-loop`, `game-docs` |
+
+### Лиды — владеют своими доменами
+
+| Роль | Что делает | Скиллы |
+|---|---|---|
+| **Game Designer** (`game-designer`) | Core loop, механики, тюнинг; держит `docs/GDD.md` в актуальном виде | `game-docs`, `game-feel`, `game-ui-ux` |
+| **Lead Programmer** (`lead-programmer`) | Качество кода, ревью, интеграция, конвенции | `godot-gdscript`, `godot-signals-groups` |
+| **Art Director** (`art-director`) | Стиль, палитра, список ассетов; единый визуал проекта | `create-game-assets`, `game-visuals` |
+| **Audio Director** (`audio-director`) | Звуковое направление, шина, эффекты, музыка | `audio-design`, `godot-audio` |
+| **QA Lead** (`qa-lead`) | Тест-стратегия, проверка Definition of Done, гейт вехи; доказательства, не мнения | `godot-gdscript-headless-testing`, `performance-optimization` |
+
+### Специалисты — делают руками
+
+| Роль | Что делает | Скиллы |
+|---|---|---|
+| **Gameplay Programmer** (`gameplay-programmer`) | Управление, ввод, камера, логика цикла, ИИ-сущности; GDScript | `godot-physics`, `input-systems`, `camera-systems`, `physics-tuning`, `game-feel`, `game-ai` |
+| **Godot Specialist** (`godot-specialist`) | Движок: сцены, ноды, ресурсы, сигналы, анимация, UI, экспорт | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `godot-animation`, `godot-ui-control`, `godot-3d-essentials`, `godot-export` |
+| **Technical Artist** (`technical-artist`) | Материалы, шейдеры, VFX, производительность; мост между артом и кодом | `game-visuals`, `godot-shaders`, `shader-programming`, `performance-optimization` |
+| **Level Designer** (`level-designer`) | Уровни: планировка, поток, темп, метрики | `level-design`, `godot-3d-essentials` (`godot-tilemap` для 2D), `procedural-gen` |
+| **UI Designer** (`ui-designer`) | HUD, меню, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
+
+У всех ролей один **Definition of Done:** игра запускается + есть **доказательство**
+(скриншот/трейс из Godot MCP или зелёный тест). Короткая версия таблицы — в `templates/docs/ROLES.md`.
+
 ## Состав репозитория
 
 ```
