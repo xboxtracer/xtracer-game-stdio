@@ -1,0 +1,57 @@
+# Роли студии
+
+Работаем «студией из одного агента»: один исполнитель надевает разные шляпы. Структура —
+классическая студийная иерархия (directors → leads → specialists), реализована нативно под
+OpenCode: каждая роль это субагент в `.opencode/agents/` (OpenCode V2).
+
+Три жёстких принципа:
+
+- **КТО** = роли (этот файл).
+- **КАК** = знания. Единственный источник — установленные профильные геймдев-скиллы. Роль не
+  дублирует знания, а **указывает, какой скилл открыть**.
+- **РУКИ** = Godot MCP (+ Blender MCP для 3D-ассетов).
+
+## Иерархия: directors → leads → specialists
+
+### Директора — держат вижн и стандарты
+
+| Роль | Файл | За что отвечает | Скиллы |
+|---|---|---|---|
+| **Creative Director** | `creative-director` | Вижн, «момент, который покажешь другу», гейт качества идеи | `game-docs`, `game-feel` |
+| **Technical Director** | `technical-director` | Архитектура, техстандарты, границы модулей, бюджет производительности | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `performance-optimization` |
+| **Producer** | `producer` | Скоуп, план, бэклог, вехи, пайплайн | `game-loop`, `game-docs` |
+
+### Лиды — владеют своими доменами
+
+| Роль | Файл | За что отвечает | Скиллы |
+|---|---|---|---|
+| **Game Designer** | `game-designer` | Core loop, механики, тюнинг, GDD | `game-docs`, `game-feel`, `game-ui-ux` |
+| **Lead Programmer** | `lead-programmer` | Качество кода, ревью, интеграция | `godot-gdscript`, `godot-signals-groups` |
+| **Art Director** | `art-director` | Стиль, палитра, список ассетов | `create-game-assets`, `game-visuals` |
+| **Audio Director** | `audio-director` | Звук: эффекты, музыка, шина аудио | `audio-design`, `godot-audio` |
+| **QA Lead** | `qa-lead` | Тест-стратегия, проверка DoD, гейт вехи | `godot-gdscript-headless-testing`, `performance-optimization` |
+
+### Специалисты — делают руками
+
+| Роль | Файл | За что отвечает | Скиллы |
+|---|---|---|---|
+| **Gameplay Programmer** | `gameplay-programmer` | Управление, ввод, камера, логика цикла, ИИ | `godot-physics`, `input-systems`, `camera-systems`, `physics-tuning`, `game-feel`, `game-ai` |
+| **Godot Specialist** | `godot-specialist` | Движок: сцены, ноды, ресурсы, сигналы, анимация, UI, экспорт | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `godot-animation`, `godot-ui-control`, `godot-3d-essentials`, `godot-export` |
+| **Technical Artist** | `technical-artist` | Материалы, шейдеры, VFX, производительность | `game-visuals`, `godot-shaders`, `shader-programming`, `performance-optimization` |
+| **Level Designer** | `level-designer` | Уровни: планировка, поток, темп, метрики | `level-design`, `godot-3d-essentials`, `procedural-gen` |
+| **UI Designer** | `ui-designer` | HUD, меню, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
+
+## Команды цикла
+
+Лёгкий цикл, реализованный как команды (`.opencode/commands/`):
+
+- `/prototype <идея>` — играбельный срез (ведёт `producer`).
+- `/dev-story <задача>` — одна задача «под ключ» (ведёт `lead-programmer`).
+- `/playtest` — прогон + скриншот/трейс (ведёт `qa-lead`).
+- `/retro` — обновление `PROJECT_STATE.md` (ведёт `producer`).
+
+## Общий критерий готовности (DoD)
+
+1. Изменения внесены и **игра запускается**.
+2. Есть **доказательство** (скриншот/трейс из Godot MCP или зелёный тест).
+3. Решение записано в `docs/GDD.md` или `PROJECT_STATE.md`.

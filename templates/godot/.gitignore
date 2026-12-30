@@ -1,0 +1,27 @@
+# Godot 4+
+.godot/
+/android/
+export_presets.cfg
+*.translation
+
+# Builds / exports
+build/
+dist/
+*.exe
+*.pck
+*.zip
+*.apk
+
+# Game loop scratch (local notes / journals)
+.game-loop/
+
+# Python helpers
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

@@ -1,0 +1,16 @@
+; Engine configuration file.
+; Godot 4.x — project boot file.
+
+config_version=5
+
+[application]
+
+config/name="{{GAME_NAME}}"
+config/description="Built by the OpenCode game studio"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.svg"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
