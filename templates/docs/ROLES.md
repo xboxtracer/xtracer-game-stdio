@@ -38,9 +38,22 @@ OpenCode: каждая роль это субагент в `.opencode/agents/` (
 | **Gameplay Programmer** | `gameplay-programmer` | Управление, ввод, камера, логика цикла, ИИ | `godot-physics`, `input-systems`, `camera-systems`, `physics-tuning`, `game-feel`, `game-ai` |
 | **Godot Specialist** | `godot-specialist` | Движок: сцены, ноды, ресурсы, сигналы, анимация, UI, экспорт | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `godot-animation`, `godot-ui-control`, `godot-3d-essentials`, `godot-export` |
 | **Technical Artist** | `technical-artist` | Материалы, шейдеры, VFX, производительность | `game-visuals`, `godot-shaders`, `shader-programming`, `performance-optimization` |
+| **Sound Designer** | `sound-designer` | Реализация звука в движке: плееры, шины, микс, вариации | `godot-audio`, `audio-design` |
 | **Level Designer** | `level-designer` | Уровни: планировка, поток, темп, метрики | `level-design`, `godot-3d-essentials`, `procedural-gen` |
 | **UX Designer** | `ux-designer` | Путь игрока: поток экранов, онбординг, обратная связь, доступность | `game-ui-ux`, `input-systems`, `game-docs` |
 | **UI Designer** | `ui-designer` | HUD и меню: вёрстка, тема, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
+
+## Резерв: роли на будущее
+
+Эти роли **не держим активными** — держим наготове и включаем только по триггеру. Пока триггера нет,
+роль не нужна и только размывает ответственность (и тянет проект в свою сторону).
+
+| Роль | Триггер (когда включать) | Зачем |
+|---|---|---|
+| `ai-programmer` | ИИ-соперники становятся ключевой фичей | Глубокое поведение ботов — глубже, чем позволяет `game-ai` у `gameplay-programmer` |
+| `performance-analyst` | Этап M3 — оптимизация под целевой FPS | Замеры, бюджеты кадра, поиск узких мест |
+| `release-manager` | Этап M4 — выпуск | Экспорт, версионирование, чек-лист релиза, стор |
+| `localization-lead` | Выход на >1 язык | Строки, шрифты, вёрстка под языки |
 
 ## Команды цикла
 

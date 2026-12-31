@@ -7,12 +7,12 @@
 
 ## Идея в трёх строках
 
-- **КТО** = роли (иерархия directors → leads → specialists, 14 субагентов).
+- **КТО** = роли (иерархия directors → leads → specialists, 15 субагентов).
 - **КАК** = знания. Единственный источник — установленные профильные геймдев-скиллы (Godot,
   дисциплины, жанры, воркфлоу). Роли не дублируют знания, а указывают, какой скилл открыть.
 - **РУКИ** = Godot MCP (плюс Blender MCP для 3D-ассетов).
 
-## Роли студии (14)
+## Роли студии (15)
 
 Роли не держат знания в себе — каждая **открывает нужный скилл** под задачу. «Скилл» здесь —
 установленный профильный модуль знаний (движок, дисциплина, жанр, воркфлоу). Ниже: чем
@@ -43,18 +43,20 @@
 | **Gameplay Programmer** (`gameplay-programmer`) | Управление, ввод, камера, логика цикла, ИИ-сущности; GDScript | `godot-physics`, `input-systems`, `camera-systems`, `physics-tuning`, `game-feel`, `game-ai` |
 | **Godot Specialist** (`godot-specialist`) | Движок: сцены, ноды, ресурсы, сигналы, анимация, UI, экспорт | `godot-nodes-scenes`, `godot-resources`, `godot-signals-groups`, `godot-animation`, `godot-ui-control`, `godot-3d-essentials`, `godot-export` |
 | **Technical Artist** (`technical-artist`) | Материалы, шейдеры, VFX, производительность; мост между артом и кодом | `game-visuals`, `godot-shaders`, `shader-programming`, `performance-optimization` |
+| **Sound Designer** (`sound-designer`) | Реализация звука в движке: плееры, шины, микс, вариации | `godot-audio`, `audio-design` |
 | **Level Designer** (`level-designer`) | Уровни: планировка, поток, темп, метрики | `level-design`, `godot-3d-essentials` (`godot-tilemap` для 2D), `procedural-gen` |
 | **UX Designer** (`ux-designer`) | Путь игрока: поток экранов, онбординг, обратная связь, читаемость, доступность | `game-ui-ux`, `input-systems`, `game-docs` |
 | **UI Designer** (`ui-designer`) | HUD и меню: вёрстка, тема, навигация геймпадом | `game-ui-ux`, `godot-ui-control` |
 
 У всех ролей один **Definition of Done:** игра запускается + есть **доказательство**
-(скриншот/трейс из Godot MCP или зелёный тест). Короткая версия таблицы — в `templates/docs/ROLES.md`.
+(скриншот/трейс из Godot MCP или зелёный тест). Короткая версия таблицы и **резерв ролей на будущее**
+(включаем по триггеру) — в `templates/docs/ROLES.md`.
 
 ## Состав репозитория
 
 ```
 .opencode/
-  agents/     14 ролей студии (directors → leads → specialists)
+  agents/     15 ролей студии (directors → leads → specialists)
   commands/   команды цикла: /prototype, /dev-story, /playtest, /retro
 templates/
   AGENTS.md           правила проекта для агентов
